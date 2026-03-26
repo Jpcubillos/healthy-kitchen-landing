@@ -64,9 +64,9 @@ export function PricingSection() {
 
             {/* Price */}
             <div className="flex items-end gap-3 pt-2">
-              <span className="font-serif text-5xl text-foreground">$11.99</span>
+              <span className="font-serif text-5xl text-foreground">$9.99</span>
               <div className="flex flex-col pb-1">
-                <span className="text-muted-foreground font-sans text-sm line-through">$22 USD</span>
+                <span className="text-muted-foreground font-sans text-sm line-through">$20 USD</span>
                 <span className="text-primary font-semibold font-sans text-sm">USD</span>
               </div>
             </div>
