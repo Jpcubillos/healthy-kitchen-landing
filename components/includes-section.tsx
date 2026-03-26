@@ -28,6 +28,19 @@ const ebooks = [
       "Alternativas más saludables",
     ],
   },
+  {
+    image: "",
+    badge: "BONUS GRATIS",
+    title: "Planificador semanal de comidas",
+    description:
+      "Organiza desayuno, almuerzo y cena en minutos para dejar de improvisar.",
+    bullets: [
+      "Vista semanal simple",
+      "Te ayuda a mantener consistencia",
+      "Ideal para ahorrar tiempo diario",
+      "Incluido dentro del pack",
+    ],
+  },
 ];
 
 export function IncludesSection() {
@@ -39,24 +52,37 @@ export function IncludesSection() {
             ¿Qué incluye el pack?
           </h2>
           <p className="text-muted-foreground font-sans text-base md:text-lg max-w-xl mx-auto leading-relaxed">
-            Dos ebooks digitales llenos de recetas prácticas y deliciosas.
+            Un sistema completo con recetas rapidas y planificacion semanal para facilitar tu alimentacion.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-7">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-7">
           {ebooks.map((ebook) => (
             <div
               key={ebook.title}
               className="bg-card rounded-2xl shadow-sm ring-1 ring-border overflow-hidden hover:shadow-md transition-shadow"
             >
               {/* Cover image */}
-              <div className="relative h-52 overflow-hidden">
-                <Image
-                  src={ebook.image}
-                  alt={ebook.title}
-                  fill
-                  className="object-cover object-top"
-                />
+              <div className="relative h-52 overflow-hidden bg-secondary/40">
+                {ebook.image ? (
+                  <Image
+                    src={ebook.image}
+                    alt={ebook.title}
+                    fill
+                    className="object-cover object-top"
+                  />
+                ) : (
+                  <div className="h-full w-full p-5 flex items-center justify-center">
+                    <div className="w-full max-w-52 rounded-xl bg-background ring-1 ring-border p-4">
+                      <p className="text-xs text-muted-foreground font-sans mb-2">Preview semanal</p>
+                      <div className="grid grid-cols-7 gap-1">
+                        {Array.from({ length: 21 }).map((_, index) => (
+                          <span key={index} className="h-2 rounded bg-primary/20" />
+                        ))}
+                      </div>
+                    </div>
+                  </div>
+                )}
                 <span className="absolute top-3 left-3 bg-primary text-primary-foreground text-xs font-semibold px-3 py-1 rounded-full font-sans">
                   {ebook.badge}
                 </span>
@@ -81,6 +107,15 @@ export function IncludesSection() {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="flex justify-center mt-10">
+          <a
+            href="#pricing"
+            className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground font-sans font-semibold text-base px-8 py-3 shadow-sm hover:opacity-90 transition-opacity"
+          >
+            Empieza hoy
+          </a>
         </div>
       </div>
     </section>

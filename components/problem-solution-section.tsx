@@ -1,17 +1,15 @@
 import { XCircle, CheckCircle2 } from "lucide-react";
 
 const problems = [
-  "No tengo tiempo para cocinar",
-  "No sé qué recetas saludables hacer",
-  "Quiero comer mejor sin gastar demasiado",
-  "Me gustan los postres pero quiero opciones más equilibradas",
+  "No tienes tiempo para cocinar",
+  "Comes mal o improvisas",
+  "No sabes que preparar",
 ];
 
 const solutions = [
-  "Recetas listas en minutos",
-  "Preparaciones simples y guiadas",
-  "Ingredientes comunes y económicos",
-  "Opciones dulces y saladas en un solo pack",
+  "Tienes un sistema organizado",
+  "Comes saludable sin esfuerzo",
+  "Ahorras tiempo cada dia",
 ];
 
 export function ProblemSolutionSection() {
@@ -20,10 +18,10 @@ export function ProblemSolutionSection() {
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3 text-balance">
-            ¿Te identificas con algo de esto?
+            Tu antes y despues con el pack
           </h2>
           <p className="text-muted-foreground font-sans text-base md:text-lg max-w-xl mx-auto leading-relaxed">
-            El Healthy Kitchen Pack está pensado exactamente para ti.
+            Mira como cambia tu rutina cuando tienes recetas rapidas y un plan claro.
           </p>
         </div>
 
@@ -32,7 +30,7 @@ export function ProblemSolutionSection() {
           <div className="bg-card rounded-2xl p-7 shadow-sm ring-1 ring-border">
             <div className="flex items-center gap-2 mb-5">
               <XCircle className="w-5 h-5 text-destructive" aria-hidden="true" />
-              <h3 className="font-semibold text-foreground font-sans text-base">El problema</h3>
+              <h3 className="font-semibold text-foreground font-sans text-base">Antes</h3>
             </div>
             <ul className="space-y-3">
               {problems.map((p) => (
@@ -50,7 +48,7 @@ export function ProblemSolutionSection() {
           <div className="bg-primary/10 rounded-2xl p-7 shadow-sm ring-1 ring-primary/20">
             <div className="flex items-center gap-2 mb-5">
               <CheckCircle2 className="w-5 h-5 text-primary" aria-hidden="true" />
-              <h3 className="font-semibold text-foreground font-sans text-base">La solución</h3>
+              <h3 className="font-semibold text-foreground font-sans text-base">Despues</h3>
             </div>
             <ul className="space-y-3">
               {solutions.map((s) => (

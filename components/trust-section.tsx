@@ -25,12 +25,18 @@ export function TrustSection() {
   return (
     <section className="py-20 px-4 bg-background">
       <div className="max-w-5xl mx-auto">
+        <div className="mb-8 rounded-2xl bg-primary/10 ring-1 ring-primary/20 px-6 py-4 text-center">
+          <p className="font-sans text-sm md:text-base text-foreground">
+            Mas de <strong className="text-primary">100 personas</strong> ya descargaron el Healthy Kitchen Pack.
+          </p>
+        </div>
+
         <div className="text-center mb-12">
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3 text-balance">
-            Hecho con propósito
+            Confianza para tomar accion hoy
           </h2>
           <p className="text-muted-foreground font-sans text-base md:text-lg max-w-xl mx-auto leading-relaxed">
-            No son recetas genéricas. Son recetas pensadas para el día a día de personas reales.
+            Un pack digital practico, claro y facil de aplicar desde el primer dia.
           </p>
         </div>
 

@@ -17,7 +17,7 @@ export function FinalCtaSection() {
           href="#pricing"
           className="inline-flex items-center justify-center bg-primary text-primary-foreground font-semibold px-10 py-4 rounded-full text-base shadow-md hover:opacity-90 transition-opacity font-sans mt-2"
         >
-          Comprar ahora
+          Quiero comer mejor
         </a>
         <p className="text-xs text-muted-foreground font-sans">
           Acceso inmediato · Formato digital · Pago seguro

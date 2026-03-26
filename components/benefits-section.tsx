@@ -3,23 +3,23 @@ import { Clock, ShoppingBasket, Salad, Calendar } from "lucide-react";
 const benefits = [
   {
     icon: Clock,
-    title: "Recetas rápidas",
-    description: "Comidas y postres listos en 10 a 15 minutos. Sin procesos complicados.",
+    title: "No vuelves a pensar que cocinar",
+    description: "Tienes ideas claras para toda la semana y dejas de improvisar cada dia.",
   },
   {
     icon: ShoppingBasket,
-    title: "Ingredientes simples",
-    description: "Todo lo que necesitas lo encuentras en cualquier supermercado.",
+    title: "Comes mejor sin gastar mas dinero",
+    description: "Las recetas usan ingredientes accesibles para cuidar tu alimentacion y tu bolsillo.",
   },
   {
     icon: Salad,
-    title: "Opciones más saludables",
-    description: "Versiones más equilibradas de tus comidas y postres favoritos.",
+    title: "Ahorras tiempo todos los dias",
+    description: "Preparas comidas y postres rapidos en minutos, incluso en dias ocupados.",
   },
   {
     icon: Calendar,
-    title: "Ideal para días ocupados",
-    description: "Diseñado para personas con rutinas activas que quieren comer bien.",
+    title: "Evitas comer cualquier cosa por falta de tiempo",
+    description: "Con un sistema practico, mantienes el enfoque sin depender de opciones de ultimo minuto.",
   },
 ];
 
@@ -29,10 +29,10 @@ export function BenefitsSection() {
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3 text-balance">
-            ¿Por qué el Healthy Kitchen Pack?
+            Beneficios reales para tu dia a dia
           </h2>
           <p className="text-muted-foreground font-sans text-base md:text-lg max-w-xl mx-auto leading-relaxed">
-            Todo lo que necesitas para empezar a comer mejor, sin complicaciones.
+            Esto no es solo un recetario. Es una forma simple de comer mejor sin complicarte.
           </p>
         </div>
 
