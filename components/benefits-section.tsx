@@ -3,23 +3,23 @@ import { Clock, ShoppingBasket, Salad, Calendar } from "lucide-react";
 const benefits = [
   {
     icon: Clock,
-    title: "No vuelves a pensar que cocinar",
-    description: "Tienes ideas claras para toda la semana y dejas de improvisar cada dia.",
+    title: "You stop wondering what to cook",
+    description: "You get clear ideas for the whole week and stop improvising every day.",
   },
   {
     icon: ShoppingBasket,
-    title: "Comes mejor sin gastar mas dinero",
-    description: "Las recetas usan ingredientes accesibles para cuidar tu alimentacion y tu bolsillo.",
+    title: "Eat better without spending more",
+    description: "Recipes use affordable ingredients to support your health and your budget.",
   },
   {
     icon: Salad,
-    title: "Ahorras tiempo todos los dias",
-    description: "Preparas comidas y postres rapidos en minutos, incluso en dias ocupados.",
+    title: "Save time every day",
+    description: "Make quick meals and desserts in minutes, even on busy days.",
   },
   {
     icon: Calendar,
-    title: "Evitas comer cualquier cosa por falta de tiempo",
-    description: "Con un sistema practico, mantienes el enfoque sin depender de opciones de ultimo minuto.",
+    title: "Avoid random meals when you're short on time",
+    description: "With a practical system, you stay on track without relying on last-minute choices.",
   },
 ];
 
@@ -29,10 +29,10 @@ export function BenefitsSection() {
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3 text-balance">
-            Beneficios reales para tu dia a dia
+            Real benefits for your everyday life
           </h2>
           <p className="text-muted-foreground font-sans text-base md:text-lg max-w-xl mx-auto leading-relaxed">
-            Esto no es solo un recetario. Es una forma simple de comer mejor sin complicarte.
+            This is more than a recipe book. It's a simple way to eat better without stress.
           </p>
         </div>
 

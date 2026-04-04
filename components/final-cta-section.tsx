@@ -7,20 +7,20 @@ export function FinalCtaSection() {
           🌿
         </span>
         <h2 className="font-serif text-3xl md:text-5xl text-foreground leading-tight text-balance">
-          Empieza hoy a comer mejor de forma simple
+          Start eating better today in a simple way
         </h2>
         <p className="text-muted-foreground font-sans text-base md:text-lg max-w-lg leading-relaxed text-pretty">
-          Obtén el Healthy Kitchen Pack y descubre recetas rápidas, prácticas y deliciosas
-          para tu día a día.
+          Get the Healthy Kitchen Pack and discover quick, practical, and delicious recipes
+          for your everyday life.
         </p>
         <a
           href="#pricing"
           className="inline-flex items-center justify-center bg-primary text-primary-foreground font-semibold px-10 py-4 rounded-full text-base shadow-md hover:opacity-90 transition-opacity font-sans mt-2"
         >
-          Quiero comer mejor
+          I want to eat better
         </a>
         <p className="text-xs text-muted-foreground font-sans">
-          Acceso inmediato · Formato digital · Pago seguro
+          Instant access · Digital format · Secure checkout
         </p>
       </div>
     </section>

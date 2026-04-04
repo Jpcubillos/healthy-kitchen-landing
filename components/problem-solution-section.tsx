@@ -1,15 +1,15 @@
 import { XCircle, CheckCircle2 } from "lucide-react";
 
 const problems = [
-  "No tienes tiempo para cocinar",
-  "Comes mal o improvisas",
-  "No sabes que preparar",
+  "You don't have time to cook",
+  "You eat poorly or improvise",
+  "You don't know what to prepare",
 ];
 
 const solutions = [
-  "Tienes un sistema organizado",
-  "Comes saludable sin esfuerzo",
-  "Ahorras tiempo cada dia",
+  "You have an organized system",
+  "You eat healthy with less effort",
+  "You save time every day",
 ];
 
 export function ProblemSolutionSection() {
@@ -18,10 +18,10 @@ export function ProblemSolutionSection() {
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3 text-balance">
-            Tu antes y despues con el pack
+            Your before and after with the pack
           </h2>
           <p className="text-muted-foreground font-sans text-base md:text-lg max-w-xl mx-auto leading-relaxed">
-            Mira como cambia tu rutina cuando tienes recetas rapidas y un plan claro.
+            See how your routine changes when you have quick recipes and a clear plan.
           </p>
         </div>
 
@@ -30,7 +30,7 @@ export function ProblemSolutionSection() {
           <div className="bg-card rounded-2xl p-7 shadow-sm ring-1 ring-border">
             <div className="flex items-center gap-2 mb-5">
               <XCircle className="w-5 h-5 text-destructive" aria-hidden="true" />
-              <h3 className="font-semibold text-foreground font-sans text-base">Antes</h3>
+              <h3 className="font-semibold text-foreground font-sans text-base">Before</h3>
             </div>
             <ul className="space-y-3">
               {problems.map((p) => (
@@ -48,7 +48,7 @@ export function ProblemSolutionSection() {
           <div className="bg-primary/10 rounded-2xl p-7 shadow-sm ring-1 ring-primary/20">
             <div className="flex items-center gap-2 mb-5">
               <CheckCircle2 className="w-5 h-5 text-primary" aria-hidden="true" />
-              <h3 className="font-semibold text-foreground font-sans text-base">Despues</h3>
+              <h3 className="font-semibold text-foreground font-sans text-base">After</h3>
             </div>
             <ul className="space-y-3">
               {solutions.map((s) => (

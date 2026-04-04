@@ -14,8 +14,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Healthy Kitchen Pack — 2 Ebooks de Recetas Saludables',
-  description: 'Descubre 20 comidas saludables en 15 minutos y 15 postres fáciles en 10 minutos. El Healthy Kitchen Pack: recetas rápidas, simples y deliciosas.',
+  title: 'Healthy Kitchen Pack - 2 Healthy Recipe Ebooks',
+  description: 'Discover 20 healthy meals in 15 minutes and 15 easy desserts in 10 minutes. Healthy Kitchen Pack: quick, simple, and delicious recipes.',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -43,7 +43,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="es"
+      lang="en"
       className={`${dmSerif.variable} ${inter.variable}`}
       suppressHydrationWarning
     >

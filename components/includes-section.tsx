@@ -4,41 +4,41 @@ import Image from "next/image";
 const ebooks = [
   {
     image: "/ebook-comidas.png",
-    badge: "Comidas",
-    title: "20 comidas saludables que puedes preparar en 15 minutos",
+    badge: "Meals",
+    title: "20 healthy meals you can prepare in 15 minutes",
     description:
-      "Recetas prácticas para comer mejor sin gastar mucho tiempo ni dinero.",
+      "Practical recipes to eat better without spending too much time or money.",
     bullets: [
-      "20 recetas rápidas",
-      "Ingredientes accesibles",
-      "Opciones nutritivas",
-      "Ideal para rutinas ocupadas",
+      "20 quick recipes",
+      "Accessible ingredients",
+      "Nutritious options",
+      "Perfect for busy routines",
     ],
   },
   {
     image: "/ebook-postres.png",
-    badge: "Postres",
-    title: "15 postres saludables fáciles que puedes hacer en 10 minutos",
+    badge: "Desserts",
+    title: "15 easy healthy desserts you can make in 10 minutes",
     description:
-      "Postres dulces, rápidos y más equilibrados para disfrutar sin culpa.",
+      "Sweet, quick, and more balanced desserts to enjoy without guilt.",
     bullets: [
-      "15 recetas fáciles",
-      "Dulces en menos de 10 minutos",
-      "Ingredientes simples",
-      "Alternativas más saludables",
+      "15 easy recipes",
+      "Desserts in under 10 minutes",
+      "Simple ingredients",
+      "Healthier alternatives",
     ],
   },
   {
-    image: "",
-    badge: "BONUS GRATIS",
-    title: "Planificador semanal de comidas",
+    image: "/BonusPreview.png",
+    badge: "FREE BONUS",
+    title: "Weekly meal planner",
     description:
-      "Organiza desayuno, almuerzo y cena en minutos para dejar de improvisar.",
+      "Organize breakfast, lunch, and dinner in minutes so you can stop improvising.",
     bullets: [
-      "Vista semanal simple",
-      "Te ayuda a mantener consistencia",
-      "Ideal para ahorrar tiempo diario",
-      "Incluido dentro del pack",
+      "Simple weekly view",
+      "Helps you stay consistent",
+      "Great for saving time every day",
+      "Included in the pack",
     ],
   },
 ];
@@ -49,10 +49,10 @@ export function IncludesSection() {
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3 text-balance">
-            ¿Qué incluye el pack?
+            What's included in the pack?
           </h2>
           <p className="text-muted-foreground font-sans text-base md:text-lg max-w-xl mx-auto leading-relaxed">
-            Un sistema completo con recetas rapidas y planificacion semanal para facilitar tu alimentacion.
+            A complete system with quick recipes and weekly planning to make healthy eating easier.
           </p>
         </div>
 
@@ -74,7 +74,7 @@ export function IncludesSection() {
                 ) : (
                   <div className="h-full w-full p-5 flex items-center justify-center">
                     <div className="w-full max-w-52 rounded-xl bg-background ring-1 ring-border p-4">
-                      <p className="text-xs text-muted-foreground font-sans mb-2">Preview semanal</p>
+                      <p className="text-xs text-muted-foreground font-sans mb-2">Weekly preview</p>
                       <div className="grid grid-cols-7 gap-1">
                         {Array.from({ length: 21 }).map((_, index) => (
                           <span key={index} className="h-2 rounded bg-primary/20" />
@@ -114,7 +114,7 @@ export function IncludesSection() {
             href="#pricing"
             className="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground font-sans font-semibold text-base px-8 py-3 shadow-sm hover:opacity-90 transition-opacity"
           >
-            Empieza hoy
+            Start today
           </a>
         </div>
       </div>

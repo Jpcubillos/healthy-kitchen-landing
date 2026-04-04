@@ -3,21 +3,21 @@ import { Users, FileText, Sprout } from "lucide-react";
 const trustItems = [
   {
     icon: Users,
-    title: "Diseñado para personas reales",
+    title: "Designed for real people",
     description:
-      "Con rutinas reales. Sin tiempo libre ni habilidades de chef. Solo ganas de comer mejor.",
+      "Built for real routines. No extra free time or chef skills needed. Just the desire to eat better.",
   },
   {
     icon: FileText,
-    title: "Formato digital, práctico y fácil",
+    title: "Digital, practical, and easy format",
     description:
-      "Accede desde tu celular, tablet o computadora. Siempre disponible cuando lo necesitas.",
+      "Access it from your phone, tablet, or computer. Always available when you need it.",
   },
   {
     icon: Sprout,
-    title: "Ideal para empezar sin complicaciones",
+    title: "Ideal for getting started with ease",
     description:
-      "Recetas paso a paso con ingredientes que ya conoces. Sin jerga de nutricionista.",
+      "Step-by-step recipes with ingredients you already know. No complicated nutrition jargon.",
   },
 ];
 
@@ -27,16 +27,16 @@ export function TrustSection() {
       <div className="max-w-5xl mx-auto">
         <div className="mb-8 rounded-2xl bg-primary/10 ring-1 ring-primary/20 px-6 py-4 text-center">
           <p className="font-sans text-sm md:text-base text-foreground">
-            Mas de <strong className="text-primary">100 personas</strong> ya descargaron el Healthy Kitchen Pack.
+            Over <strong className="text-primary">100 people</strong> have already downloaded the Healthy Kitchen Pack.
           </p>
         </div>
 
         <div className="text-center mb-12">
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3 text-balance">
-            Confianza para tomar accion hoy
+            Confidence to take action today
           </h2>
           <p className="text-muted-foreground font-sans text-base md:text-lg max-w-xl mx-auto leading-relaxed">
-            Un pack digital practico, claro y facil de aplicar desde el primer dia.
+            A practical digital pack that is clear and easy to apply from day one.
           </p>
         </div>
 

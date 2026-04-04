@@ -5,24 +5,24 @@ import { ChevronDown } from "lucide-react";
 
 const faqs = [
   {
-    q: "¿En qué formato recibiré los ebooks?",
-    a: "Los ebooks están en formato PDF de alta calidad, optimizados para leerse en cualquier dispositivo.",
+    q: "In what format will I receive the ebooks?",
+    a: "The ebooks are delivered in high-quality PDF format, optimized for any device.",
   },
   {
-    q: "¿Puedo verlos desde el celular?",
-    a: "Sí, puedes abrirlos desde cualquier smartphone, tablet o computadora con un lector de PDF.",
+    q: "Can I view them on my phone?",
+    a: "Yes, you can open them on any smartphone, tablet, or computer with a PDF reader.",
   },
   {
-    q: "¿Necesito ingredientes difíciles de conseguir?",
-    a: "No. Todas las recetas usan ingredientes comunes que encuentras en cualquier supermercado de tu ciudad.",
+    q: "Do I need hard-to-find ingredients?",
+    a: "No. All recipes use common ingredients you can find in most supermarkets.",
   },
   {
-    q: "¿Las recetas son aptas para principiantes?",
-    a: "Absolutamente. Están redactadas paso a paso y pensadas para personas sin experiencia culinaria avanzada.",
+    q: "Are the recipes beginner-friendly?",
+    a: "Absolutely. They are written step by step and designed for people without advanced cooking experience.",
   },
   {
-    q: "¿El acceso es inmediato?",
-    a: "Sí. Después de completar tu compra recibirás el enlace de descarga de inmediato por correo electrónico.",
+    q: "Is access immediate?",
+    a: "Yes. After completing your purchase, you will receive the download link immediately by email.",
   },
 ];
 
@@ -34,10 +34,10 @@ export function FaqSection() {
       <div className="max-w-2xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3 text-balance">
-            Preguntas frecuentes
+            Frequently asked questions
           </h2>
           <p className="text-muted-foreground font-sans text-base leading-relaxed">
-            Resolvemos tus dudas antes de que las tengas.
+            We answer your questions before they even come up.
           </p>
         </div>
 

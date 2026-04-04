@@ -1,25 +1,25 @@
 import { CheckCircle2, Zap } from "lucide-react";
 
 const includes = [
-  "Ebook 1: 20 Comidas saludables en 15 minutos",
-  "Ebook 2: 15 Postres saludables en 10 minutos",
-  "BONUS: Planificador semanal de comidas",
-  "Acceso inmediato en formato digital (PDF)",
+  "Ebook 1: 20 healthy meals in 15 minutes",
+  "Ebook 2: 15 healthy desserts in 10 minutes",
+  "BONUS: Weekly meal planner",
+  "Instant access in digital format (PDF)",
 ];
 
 const individualEbooks = [
   {
-    title: "20 Comidas Saludables",
-    subtitle: "20 recetas rápidas en 15 minutos",
-    price: "$6.00",
-    label: "Comprar ebook",
+    title: "20 Healthy Meals",
+    subtitle: "20 quick recipes in 15 minutes",
+    price: "$7.00",
+    label: "Buy ebook",
     href: "https://pay.hotmart.com/Y104815004V?bid=1773032097318",
   },
   {
-    title: "15 Postres Saludables",
-    subtitle: "15 postres listos en 10 minutos",
-    price: "$6.00",
-    label: "Comprar ebook",
+    title: "15 Healthy Desserts",
+    subtitle: "15 desserts ready in 10 minutes",
+    price: "$5.60",
+    label: "Buy ebook",
     href: "https://pay.hotmart.com/M104815043M?bid=1773032549603",
   },
 ];
@@ -30,10 +30,10 @@ export function PricingSection() {
       <div className="max-w-lg mx-auto">
         <div className="text-center mb-10">
           <h2 className="font-serif text-3xl md:text-4xl text-foreground mb-3 text-balance">
-            Obtén el pack completo
+            Get the full pack
           </h2>
           <p className="text-muted-foreground font-sans text-base leading-relaxed">
-            Una sola inversion para transformar tu alimentacion diaria.
+            One single investment to transform your daily eating habits.
           </p>
         </div>
 
@@ -41,7 +41,7 @@ export function PricingSection() {
           {/* Top banner */}
           <div className="bg-primary px-8 py-4 flex items-center justify-between">
             <span className="text-primary-foreground font-semibold font-sans text-sm tracking-wide uppercase">
-              Oferta especial por tiempo limitado
+              Special limited-time offer
             </span>
             <Zap className="w-4 h-4 text-primary-foreground" aria-hidden="true" />
           </div>
@@ -64,14 +64,14 @@ export function PricingSection() {
 
             {/* Price */}
             <div className="flex items-end gap-3 pt-2">
-              <span className="font-serif text-5xl text-foreground">$9.99</span>
+              <span className="font-serif text-5xl text-foreground">$10.99</span>
               <div className="flex flex-col pb-1">
-                <span className="text-muted-foreground font-sans text-sm line-through">$20 USD</span>
+                <span className="text-muted-foreground font-sans text-sm line-through">$22 USD</span>
                 <span className="text-primary font-semibold font-sans text-sm">USD</span>
               </div>
             </div>
             <p className="text-sm font-sans text-muted-foreground -mt-2">
-              Menos de lo que cuesta una comida rapida.
+              Less than the cost of a fast-food meal.
             </p>
 
             {/* CTA */}
@@ -79,11 +79,11 @@ export function PricingSection() {
               href="https://pay.hotmart.com/E104814584R?bid=1773030880193"
               className="w-full inline-flex items-center justify-center bg-primary text-primary-foreground font-semibold px-8 py-4 rounded-full text-base shadow-md hover:opacity-90 transition-opacity font-sans"
             >
-              Quiero mi pack ahora
+              I want my pack now
             </a>
 
             <p className="text-center text-xs text-muted-foreground font-sans">
-              Acceso inmediato tras la compra · Pago seguro
+              Instant access after purchase · Secure checkout
             </p>
           </div>
         </div>
@@ -91,7 +91,7 @@ export function PricingSection() {
         {/* Individual ebooks — secondary options */}
         <div className="mt-12 text-center mb-4">
           <p className="text-sm text-muted-foreground font-sans">
-          <strong className="text-foreground">¿Prefieres solo uno? También disponibles por separado.</strong>
+          <strong className="text-foreground">Prefer just one? Also available separately.</strong>
           </p>
         </div>
 
@@ -120,7 +120,7 @@ export function PricingSection() {
                 href={ebook.href}
                 className="w-full inline-flex items-center justify-center border border-primary text-primary font-semibold px-4 py-2 rounded-full text-sm hover:bg-primary hover:text-primary-foreground transition-colors font-sans"
               >
-                Empieza hoy
+                Start today
               </a>
             </div>
           ))}
